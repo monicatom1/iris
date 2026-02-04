@@ -2,7 +2,7 @@
 
 This project focuses on predicting the species of an Iris flower using machine learning techniques. The Iris dataset is a classic and widely used dataset in data science, consisting of four features: sepal length, sepal width, petal length, and petal width.
 
-<img src="C:\Users\MONICA\ICTAK_DSA\Web_Devp\Streamlit\static\image\Recording2026-02-04100831-ezgif.com-video-to-gif-converter.gif">
+<img src="https://github.com/monicatom1/iris/blob/main/static/image/Recording2026-02-04100831-ezgif.com-video-to-gif-converter.gif">
 
 ##Setting environment
 *Creating a enviroment*
