@@ -4,7 +4,7 @@ This project focuses on predicting the species of an Iris flower using machine l
 
 <img src="https://github.com/monicatom1/iris/blob/main/static/image/Recording2026-02-04100831-ezgif.com-video-to-gif-converter.gif">
 
-##Setting environment
+**Setting environment**
 *Creating a enviroment*
 ```Console
 python -m venv .venv
